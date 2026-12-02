@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 在本机终端运行（不要在 WorkBuddy 沙箱里跑）。
+# 在本机终端运行。
 # 读取 A7S3 机身的固件版本和三个候选属性地址。
 # 采用 ArcaneLantern kit 验证过的 macOS 方案：libusb-package + sudo。
 set -o pipefail
@@ -38,5 +38,5 @@ EOF2
 
 echo
 echo "=========================================="
-echo "把上面的输出完整贴给 WorkBuddy"
+echo "把上面的输出完整贴回。"
 echo "=========================================="
