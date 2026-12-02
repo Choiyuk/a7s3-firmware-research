@@ -5,7 +5,16 @@
 set -o pipefail
 
 BASE="$(cd "$(dirname "$0")/.." && pwd)"
-PY="$(command -v python3 || echo python3)"
+
+# 自动探测：优先找装了 libusb_package 的 python（pyusb 依赖）
+# 1) 常见路径（~/.workbuddy 等）2) 回退系统 python3
+PY=""
+for _cand in "$HOME/.workbuddy/binaries/python/versions/"*/bin/python3 \
+             "$HOME"/.venv/bin/python3 "$HOME"/venv*/bin/python3; do
+  [ -x "$_cand" ] && "$_cand" -c 'import libusb_package' 2>/dev/null && PY="$_cand" && break
+done
+[ -z "$PY" ] && command -v python3 >/dev/null 2>&1 && PY="$(command -v python3)"
+[ -z "$PY" ] && PY="python3"
 PMCA="$BASE/tools/Sony-PMCA-RE"
 
 echo "=========================================="
