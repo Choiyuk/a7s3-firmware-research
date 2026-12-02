@@ -1,0 +1,2 @@
+PRODUCT_MODEL_ALCIN_UUD {'string': '0x3c20b57', 'pointer_at': '0x4174858', 'layout': 'id,len,ptr', 'id': '0x4', 'record': '0x4174850'}
+PRODUCT_MODEL_LAX {'string': '0x3c20b45', 'pointer_at': '0x4174848', 'layout': 'id,len,ptr', 'id': '0x3', 'record': '0x4174840'}

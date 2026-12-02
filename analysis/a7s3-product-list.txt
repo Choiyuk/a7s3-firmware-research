@@ -1,0 +1,4 @@
+product state: 0x59a4f28   products: 27   getters: 137   registered: 43
+  PRODUCT_MODEL_LS = 0 -> feature index 26
+  PRODUCT_MODEL_LAX = 3 -> feature index 25
+  PRODUCT_MODEL_ALCIN_UUD = 4 -> feature index 24

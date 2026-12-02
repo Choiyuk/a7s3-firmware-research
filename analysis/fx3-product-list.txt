@@ -1,0 +1,4 @@
+product state: 0x47ce0a8   products: 9   getters: 47   registered: 11
+  PRODUCT_MODEL_LS = 0 -> feature index 8
+  PRODUCT_MODEL_LAX = 3 -> feature index 7
+  PRODUCT_MODEL_ALCIN_UUD = 4 -> feature index 6

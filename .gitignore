@@ -1,0 +1,21 @@
+# ---- 固件字节 / 镜像：绝不提交 ----
+firmware/
+*.so
+*.ko
+*.cpio
+*.bin
+*.img
+*.dat
+BODYDATA.DAT
+
+# ---- 第三方只读参考仓库：不提交 ----
+tools/
+
+# ---- QEMU 构建产物 / 日志 ----
+qemu/build/
+qemu/src/
+*.serial.log
+serial.log
+__pycache__/
+*.pyc
+.DS_Store

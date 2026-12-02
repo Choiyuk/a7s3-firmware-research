@@ -1,0 +1,3417 @@
+[
+ {
+  "name": "BKID_APP_BEEP_SOUND_ID_SHUTTER_KASHA_CONTINUOUS_3",
+  "internal_id": "0x0072",
+  "property_id": "0x02cf0072",
+  "name_record": "0x56fbb40",
+  "constructors": [
+   "0x2fe9e84"
+  ]
+ },
+ {
+  "name": "BKID_APP_BEEP_SOUND_ID_SHUTTER_KASHA_CONTINUOUS_4",
+  "internal_id": "0x0073",
+  "property_id": "0x02cf0073",
+  "name_record": "0x56fbb50",
+  "constructors": [
+   "0x2fe9ec0"
+  ]
+ },
+ {
+  "name": "BKID_APP_EXTERN_MENU_FRONT_E_SHUTTER_MODE",
+  "internal_id": "0x00fb",
+  "property_id": "0x02cf00fb",
+  "name_record": "0x56fd100",
+  "constructors": [
+   "0x2f79e3c",
+   "0x2fecb08",
+   "0x30056cc",
+   "0x3094da0"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_EXTERN_MENU_FRONT_E_SHUTTER_MODE",
+  "internal_id": "0x00fc",
+  "property_id": "0x02cf00fc",
+  "name_record": "0x56fd110",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_EXTERN_MENU_SHUTTER_TYPE",
+  "internal_id": "0x0151",
+  "property_id": "0x02cf0151",
+  "name_record": "0x56fddc0",
+  "constructors": [
+   "0x2f7c1a4",
+   "0x2fee548",
+   "0x3095c28"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_EXTERN_MENU_SHUTTER_TYPE",
+  "internal_id": "0x0152",
+  "property_id": "0x02cf0152",
+  "name_record": "0x56fddd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_EXTERN_MENU_SILENT_SHUTTER_MODE",
+  "internal_id": "0x016e",
+  "property_id": "0x02cf016e",
+  "name_record": "0x56fdf90",
+  "constructors": [
+   "0x2f7c5c4",
+   "0x2fee944",
+   "0x30071d0",
+   "0x3045130",
+   "0x3095dd8"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_EXTERN_MENU_SILENT_SHUTTER_MODE",
+  "internal_id": "0x016f",
+  "property_id": "0x02cf016f",
+  "name_record": "0x56fdfa0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SEPARATE_MOVIE_SHUTTER_SPEED",
+  "internal_id": "0x0185",
+  "property_id": "0x02cf0185",
+  "name_record": "0x56eab20",
+  "constructors": [
+   "0x2f6333c",
+   "0x301f188",
+   "0x30493c4",
+   "0x308a90c"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_HEIF_QUALITY",
+  "internal_id": "0x01e2",
+  "property_id": "0x02cf01e2",
+  "name_record": "0x56eca80",
+  "constructors": [
+   "0x2f6442c",
+   "0x308b2ec"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_HEIF_QUALITY",
+  "internal_id": "0x01e3",
+  "property_id": "0x02cf01e3",
+  "name_record": "0x56eca90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_HEIF_IMAGE_SIZE",
+  "internal_id": "0x01e6",
+  "property_id": "0x02cf01e6",
+  "name_record": "0x56ecac0",
+  "constructors": [
+   "0x2f644dc",
+   "0x308b334"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_HEIF_IMAGE_SIZE",
+  "internal_id": "0x01e7",
+  "property_id": "0x02cf01e7",
+  "name_record": "0x56ecad0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_HEIF_QUALITY_SLOT1",
+  "internal_id": "0x01ee",
+  "property_id": "0x02cf01ee",
+  "name_record": "0x56ecb40",
+  "constructors": [
+   "0x2f6463c",
+   "0x308b3c4"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_HEIF_QUALITY_SLOT1",
+  "internal_id": "0x01ef",
+  "property_id": "0x02cf01ef",
+  "name_record": "0x56ecb50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_HEIF_IMAGE_SIZE_SLOT1",
+  "internal_id": "0x01f2",
+  "property_id": "0x02cf01f2",
+  "name_record": "0x56ecb80",
+  "constructors": [
+   "0x2f646ec",
+   "0x30778e4",
+   "0x308b40c"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_HEIF_IMAGE_SIZE_SLOT1",
+  "internal_id": "0x01f3",
+  "property_id": "0x02cf01f3",
+  "name_record": "0x56ecb90",
+  "constructors": [
+   "0x2f3a8b0"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_HEIF_QUALITY_SLOT2",
+  "internal_id": "0x01fa",
+  "property_id": "0x02cf01fa",
+  "name_record": "0x56ecc00",
+  "constructors": [
+   "0x2f6484c",
+   "0x308b49c"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_HEIF_QUALITY_SLOT2",
+  "internal_id": "0x01fb",
+  "property_id": "0x02cf01fb",
+  "name_record": "0x56ecc10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_HEIF_IMAGE_SIZE_SLOT2",
+  "internal_id": "0x01fe",
+  "property_id": "0x02cf01fe",
+  "name_record": "0x56ecc40",
+  "constructors": [
+   "0x2f648fc",
+   "0x308b4e4"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_HEIF_IMAGE_SIZE_SLOT2",
+  "internal_id": "0x01ff",
+  "property_id": "0x02cf01ff",
+  "name_record": "0x56ecc50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_DRIVE_MODE_DIAL_HI_IN_ELECTRIC_SHUTTER",
+  "internal_id": "0x02b9",
+  "property_id": "0x02cf02b9",
+  "name_record": "0x56ee090",
+  "constructors": [
+   "0x2f6836c",
+   "0x2fb4e80",
+   "0x2fc2404",
+   "0x2fcfcc0",
+   "0x2fdf2ac",
+   "0x2ff8d40",
+   "0x300f62c",
+   "0x30230e0",
+   "0x3039aa4",
+   "0x304d01c",
+   "0x307a504",
+   "0x308cce4"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_DRIVE_MODE_DIAL_HI_IN_ELECTRIC_SHUTTER",
+  "internal_id": "0x02ba",
+  "property_id": "0x02cf02ba",
+  "name_record": "0x56ee0a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_DRIVE_MODE_DIAL_MID_IN_ELECTRIC_SHUTTER",
+  "internal_id": "0x02bb",
+  "property_id": "0x02cf02bb",
+  "name_record": "0x56ee0b0",
+  "constructors": [
+   "0x2f683c4",
+   "0x308cd08"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_DRIVE_MODE_DIAL_MID_IN_ELECTRIC_SHUTTER",
+  "internal_id": "0x02bc",
+  "property_id": "0x02cf02bc",
+  "name_record": "0x56ee0c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_DRIVE_MODE_DIAL_LO_IN_ELECTRIC_SHUTTER",
+  "internal_id": "0x02bd",
+  "property_id": "0x02cf02bd",
+  "name_record": "0x56ee0d0",
+  "constructors": [
+   "0x2f6841c",
+   "0x308cd2c"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_DRIVE_MODE_DIAL_LO_IN_ELECTRIC_SHUTTER",
+  "internal_id": "0x02be",
+  "property_id": "0x02cf02be",
+  "name_record": "0x56ee0e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_SHUTTER_TYPE",
+  "internal_id": "0x02cd",
+  "property_id": "0x02cf02cd",
+  "name_record": "0x56ee2d0",
+  "constructors": [
+   "0x2f6899c",
+   "0x308cf70"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_SHUTTER_TYPE",
+  "internal_id": "0x02ce",
+  "property_id": "0x02cf02ce",
+  "name_record": "0x56ee2e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_SHUTTER_TYPE_IN_INTERVAL_ANTI_DISTORTION_SHUTTER",
+  "internal_id": "0x02cf",
+  "property_id": "0x02cf02cf",
+  "name_record": "0x56ee2f0",
+  "constructors": [
+   "0x2f689f4",
+   "0x308cf94"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_SHUTTER_TYPE_IN_INTERVAL_ANTI_DISTORTION_SHUTTER",
+  "internal_id": "0x02d0",
+  "property_id": "0x02cf02d0",
+  "name_record": "0x56ee300",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_SHUTTER_TYPE",
+  "internal_id": "0x02dd",
+  "property_id": "0x02cf02dd",
+  "name_record": "0x56ee470",
+  "constructors": [
+   "0x2f68e14",
+   "0x308d144"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_SHUTTER_TYPE",
+  "internal_id": "0x02de",
+  "property_id": "0x02cf02de",
+  "name_record": "0x56ee480",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_SHUTTER_TYPE_ANTI_DISTORTION_SHUTTER",
+  "internal_id": "0x02df",
+  "property_id": "0x02cf02df",
+  "name_record": "0x56ee490",
+  "constructors": [
+   "0x2f68e6c",
+   "0x308d168"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_SHUTTER_TYPE_ANTI_DISTORTION_SHUTTER",
+  "internal_id": "0x02e0",
+  "property_id": "0x02cf02e0",
+  "name_record": "0x56ee4a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_FRONT_CURTAION_SHUTTER",
+  "internal_id": "0x02e1",
+  "property_id": "0x02cf02e1",
+  "name_record": "0x56ee4b0",
+  "constructors": [
+   "0x2f68ec4",
+   "0x308d18c"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_FRONT_CURTAION_SHUTTER",
+  "internal_id": "0x02e2",
+  "property_id": "0x02cf02e2",
+  "name_record": "0x56ee4c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_MENU_SHUTTER_SPEED",
+  "internal_id": "0x0332",
+  "property_id": "0x02cf0332",
+  "name_record": "0x56eed80",
+  "constructors": [
+   "0x2f6a7dc",
+   "0x2fb61dc",
+   "0x2fc3770",
+   "0x2fd101c",
+   "0x2fe06fc",
+   "0x2ffa18c",
+   "0x3010a7c",
+   "0x302467c",
+   "0x303aef4",
+   "0x304e468",
+   "0x307ba60",
+   "0x308dbdc"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_MENU_SHUTTER_SPEED",
+  "internal_id": "0x0333",
+  "property_id": "0x02cf0333",
+  "name_record": "0x56eed90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_AUTO_SLOW_SHUTTER",
+  "internal_id": "0x0334",
+  "property_id": "0x02cf0334",
+  "name_record": "0x56eede0",
+  "constructors": [
+   "0x2f6a8e4",
+   "0x2fb6278",
+   "0x2fc380c",
+   "0x2fd10b8",
+   "0x2fe0798",
+   "0x2ffa228",
+   "0x3010b18",
+   "0x3024724",
+   "0x303af90",
+   "0x304e504",
+   "0x307bb08",
+   "0x308dc48"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_AUTO_SLOW_SHUTTER",
+  "internal_id": "0x0335",
+  "property_id": "0x02cf0335",
+  "name_record": "0x56eedf0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_SHUTTER_SPEED_A_M_SWITCHING",
+  "internal_id": "0x033c",
+  "property_id": "0x02cf033c",
+  "name_record": "0x56eef20",
+  "constructors": [
+   "0x2f6ac54",
+   "0x308ddb0"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_SHUTTER_SPEED_A_M_SWITCHING",
+  "internal_id": "0x033d",
+  "property_id": "0x02cf033d",
+  "name_record": "0x56eef30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_IMAGE_AEL_W_SHUTTER",
+  "internal_id": "0x0358",
+  "property_id": "0x02cf0358",
+  "name_record": "0x56ef0f0",
+  "constructors": [
+   "0x2f6b17c",
+   "0x308dfd0"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_STL_AWB_LOCK_WITH_SHUTTER",
+  "internal_id": "0x036d",
+  "property_id": "0x02cf036d",
+  "name_record": "0x56ef280",
+  "constructors": [
+   "0x2f6b5f4",
+   "0x308e1a4"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STL_AWB_LOCK_WITH_SHUTTER",
+  "internal_id": "0x036e",
+  "property_id": "0x02cf036e",
+  "name_record": "0x56ef290",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_IMAGE_AF_W_SHUTTER",
+  "internal_id": "0x038b",
+  "property_id": "0x02cf038b",
+  "name_record": "0x56ef4d0",
+  "constructors": [
+   "0x2f6bc60",
+   "0x308e454"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_REMOTE_SETTINGS_HEIF_HEIF_SAVE_IMG",
+  "internal_id": "0x03df",
+  "property_id": "0x02cf03df",
+  "name_record": "0x56efbf0",
+  "constructors": [
+   "0x2f6d8e8",
+   "0x3026374",
+   "0x308f008"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_HEIF_HEIF_TRANSFER_IMG",
+  "internal_id": "0x03ef",
+  "property_id": "0x02cf03ef",
+  "name_record": "0x56efca0",
+  "constructors": [
+   "0x2f3aa48",
+   "0x2f42124"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_HEIF_HEIF_PC_SAVE_IMG",
+  "internal_id": "0x03fa",
+  "property_id": "0x02cf03fa",
+  "name_record": "0x56efd60",
+  "constructors": [
+   "0x2f6dd08",
+   "0x308b010",
+   "0x308f1bc"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_MOVIE_REC_BY_SHUTTER_BUTTON",
+  "internal_id": "0x045f",
+  "property_id": "0x02cf045f",
+  "name_record": "0x56f0650",
+  "constructors": [
+   "0x2f6fb84",
+   "0x2fe3bc4",
+   "0x2ffd594",
+   "0x301399c",
+   "0x3027dcc",
+   "0x303de08",
+   "0x3051868",
+   "0x307eca0",
+   "0x308fe94"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_HDMI_RESOLUTION",
+  "internal_id": "0x0493",
+  "property_id": "0x02cf0493",
+  "name_record": "0x56f0be0",
+  "constructors": [
+   "0x2f7164c",
+   "0x3090a04"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_OUTPUT_RESOLUTION",
+  "internal_id": "0x0495",
+  "property_id": "0x02cf0495",
+  "name_record": "0x56f0c00",
+  "constructors": [
+   "0x2f716fc",
+   "0x3090a4c"
+  ]
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_SHUTTER_SPEED_AVAILABLE0",
+  "internal_id": "0x0be3",
+  "property_id": "0x02cf0be3",
+  "name_record": "0x56ec3d0",
+  "constructors": [
+   "0x2f63ff8",
+   "0x308aeb0"
+  ]
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_SHUTTER_SPEED_AVAILABLE1",
+  "internal_id": "0x0be4",
+  "property_id": "0x02cf0be4",
+  "name_record": "0x56ec3e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_SHUTTER_SPEED_AVAILABLE2",
+  "internal_id": "0x0be5",
+  "property_id": "0x02cf0be5",
+  "name_record": "0x56ec3f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_SHUTTER_SPEED_AVAILABLE3",
+  "internal_id": "0x0be6",
+  "property_id": "0x02cf0be6",
+  "name_record": "0x56ec400",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_SHUTTER_SPEED0",
+  "internal_id": "0x0be7",
+  "property_id": "0x02cf0be7",
+  "name_record": "0x56f0e30",
+  "constructors": [
+   "0x2f71e04",
+   "0x3090d64"
+  ]
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_SHUTTER_SPEED1",
+  "internal_id": "0x0be8",
+  "property_id": "0x02cf0be8",
+  "name_record": "0x56f0e40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_SHUTTER_SPEED2",
+  "internal_id": "0x0be9",
+  "property_id": "0x02cf0be9",
+  "name_record": "0x56f0e50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_SHUTTER_SPEED3",
+  "internal_id": "0x0bea",
+  "property_id": "0x02cf0bea",
+  "name_record": "0x56f0e60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_LOG_SHOOTING",
+  "internal_id": "0x1020",
+  "property_id": "0x02cf1020",
+  "name_record": "0x56eda60",
+  "constructors": [
+   "0x2f66fd4",
+   "0x2fb473c",
+   "0x2fc1cc0",
+   "0x2fcf57c",
+   "0x2fde704",
+   "0x2ff81f8",
+   "0x300eb44",
+   "0x30224dc",
+   "0x3038fbc",
+   "0x304c4d8",
+   "0x307994c",
+   "0x308c4d8"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_LOG_SHOOTING",
+  "internal_id": "0x1021",
+  "property_id": "0x02cf1021",
+  "name_record": "0x56eda70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_EMBED_LUT_FILE",
+  "internal_id": "0x1024",
+  "property_id": "0x02cf1024",
+  "name_record": "0x56edaa0",
+  "constructors": [
+   "0x2f67084",
+   "0x308c520"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_EMBED_LUT_FILE",
+  "internal_id": "0x1025",
+  "property_id": "0x02cf1025",
+  "name_record": "0x56edab0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_BASE_ISO_SWITCH_EI",
+  "internal_id": "0x1028",
+  "property_id": "0x02cf1028",
+  "name_record": "0x56eee80",
+  "constructors": [
+   "0x2f6aa9c",
+   "0x308dcfc"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_BASE_ISO_SWITCH_EI",
+  "internal_id": "0x1029",
+  "property_id": "0x02cf1029",
+  "name_record": "0x56eee90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_SELECT_LUT",
+  "internal_id": "0x1030",
+  "property_id": "0x02cf1030",
+  "name_record": "0x56ef350",
+  "constructors": [
+   "0x2f6b85c",
+   "0x308e2a0"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_SELECT_LUT",
+  "internal_id": "0x1031",
+  "property_id": "0x02cf1031",
+  "name_record": "0x56ef360",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_APPLY_LUT",
+  "internal_id": "0x1033",
+  "property_id": "0x02cf1033",
+  "name_record": "0x56f0a40",
+  "constructors": [
+   "0x2f70d5c",
+   "0x3090658"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET0",
+  "internal_id": "0x104f",
+  "property_id": "0x02cf104f",
+  "name_record": "0x56fe830",
+  "constructors": [
+   "0x2fefca0"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET1",
+  "internal_id": "0x1050",
+  "property_id": "0x02cf1050",
+  "name_record": "0x56fe840",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET2",
+  "internal_id": "0x1051",
+  "property_id": "0x02cf1051",
+  "name_record": "0x56fe850",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET3",
+  "internal_id": "0x1052",
+  "property_id": "0x02cf1052",
+  "name_record": "0x56fe860",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET4",
+  "internal_id": "0x1053",
+  "property_id": "0x02cf1053",
+  "name_record": "0x56fe870",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET5",
+  "internal_id": "0x1054",
+  "property_id": "0x02cf1054",
+  "name_record": "0x56fe880",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET6",
+  "internal_id": "0x1055",
+  "property_id": "0x02cf1055",
+  "name_record": "0x56fe890",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET7",
+  "internal_id": "0x1056",
+  "property_id": "0x02cf1056",
+  "name_record": "0x56fe8a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET8",
+  "internal_id": "0x1057",
+  "property_id": "0x02cf1057",
+  "name_record": "0x56fe8b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET9",
+  "internal_id": "0x1058",
+  "property_id": "0x02cf1058",
+  "name_record": "0x56fe8c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET10",
+  "internal_id": "0x1059",
+  "property_id": "0x02cf1059",
+  "name_record": "0x56fe8d0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET11",
+  "internal_id": "0x105a",
+  "property_id": "0x02cf105a",
+  "name_record": "0x56fe8e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET12",
+  "internal_id": "0x105b",
+  "property_id": "0x02cf105b",
+  "name_record": "0x56fe8f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET13",
+  "internal_id": "0x105c",
+  "property_id": "0x02cf105c",
+  "name_record": "0x56fe900",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET14",
+  "internal_id": "0x105d",
+  "property_id": "0x02cf105d",
+  "name_record": "0x56fe910",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET15",
+  "internal_id": "0x105e",
+  "property_id": "0x02cf105e",
+  "name_record": "0x56fe920",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT0",
+  "internal_id": "0x105f",
+  "property_id": "0x02cf105f",
+  "name_record": "0x56feb50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT1",
+  "internal_id": "0x1060",
+  "property_id": "0x02cf1060",
+  "name_record": "0x56feb60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT2",
+  "internal_id": "0x1061",
+  "property_id": "0x02cf1061",
+  "name_record": "0x56feb70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT3",
+  "internal_id": "0x1062",
+  "property_id": "0x02cf1062",
+  "name_record": "0x56feb80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT4",
+  "internal_id": "0x1063",
+  "property_id": "0x02cf1063",
+  "name_record": "0x56feb90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT5",
+  "internal_id": "0x1064",
+  "property_id": "0x02cf1064",
+  "name_record": "0x56feba0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT6",
+  "internal_id": "0x1065",
+  "property_id": "0x02cf1065",
+  "name_record": "0x56febb0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT7",
+  "internal_id": "0x1066",
+  "property_id": "0x02cf1066",
+  "name_record": "0x56febc0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT8",
+  "internal_id": "0x1067",
+  "property_id": "0x02cf1067",
+  "name_record": "0x56febd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT9",
+  "internal_id": "0x1068",
+  "property_id": "0x02cf1068",
+  "name_record": "0x56febe0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT10",
+  "internal_id": "0x1069",
+  "property_id": "0x02cf1069",
+  "name_record": "0x56febf0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT11",
+  "internal_id": "0x106a",
+  "property_id": "0x02cf106a",
+  "name_record": "0x56fec00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT12",
+  "internal_id": "0x106b",
+  "property_id": "0x02cf106b",
+  "name_record": "0x56fec10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT13",
+  "internal_id": "0x106c",
+  "property_id": "0x02cf106c",
+  "name_record": "0x56fec20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT14",
+  "internal_id": "0x106d",
+  "property_id": "0x02cf106d",
+  "name_record": "0x56fec30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT15",
+  "internal_id": "0x106e",
+  "property_id": "0x02cf106e",
+  "name_record": "0x56fec40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID0",
+  "internal_id": "0x106f",
+  "property_id": "0x02cf106f",
+  "name_record": "0x56fee70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID1",
+  "internal_id": "0x1070",
+  "property_id": "0x02cf1070",
+  "name_record": "0x56fee80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID2",
+  "internal_id": "0x1071",
+  "property_id": "0x02cf1071",
+  "name_record": "0x56fee90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID3",
+  "internal_id": "0x1072",
+  "property_id": "0x02cf1072",
+  "name_record": "0x56feea0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID4",
+  "internal_id": "0x1073",
+  "property_id": "0x02cf1073",
+  "name_record": "0x56feeb0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID5",
+  "internal_id": "0x1074",
+  "property_id": "0x02cf1074",
+  "name_record": "0x56feec0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID6",
+  "internal_id": "0x1075",
+  "property_id": "0x02cf1075",
+  "name_record": "0x56feed0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID7",
+  "internal_id": "0x1076",
+  "property_id": "0x02cf1076",
+  "name_record": "0x56feee0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID8",
+  "internal_id": "0x1077",
+  "property_id": "0x02cf1077",
+  "name_record": "0x56feef0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID9",
+  "internal_id": "0x1078",
+  "property_id": "0x02cf1078",
+  "name_record": "0x56fef00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID10",
+  "internal_id": "0x1079",
+  "property_id": "0x02cf1079",
+  "name_record": "0x56fef10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID11",
+  "internal_id": "0x107a",
+  "property_id": "0x02cf107a",
+  "name_record": "0x56fef20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID12",
+  "internal_id": "0x107b",
+  "property_id": "0x02cf107b",
+  "name_record": "0x56fef30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID13",
+  "internal_id": "0x107c",
+  "property_id": "0x02cf107c",
+  "name_record": "0x56fef40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID14",
+  "internal_id": "0x107d",
+  "property_id": "0x02cf107d",
+  "name_record": "0x56fef50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID15",
+  "internal_id": "0x107e",
+  "property_id": "0x02cf107e",
+  "name_record": "0x56fef60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT0",
+  "internal_id": "0x107f",
+  "property_id": "0x02cf107f",
+  "name_record": "0x56ff190",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT1",
+  "internal_id": "0x1080",
+  "property_id": "0x02cf1080",
+  "name_record": "0x56ff1a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT2",
+  "internal_id": "0x1081",
+  "property_id": "0x02cf1081",
+  "name_record": "0x56ff1b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT3",
+  "internal_id": "0x1082",
+  "property_id": "0x02cf1082",
+  "name_record": "0x56ff1c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT4",
+  "internal_id": "0x1083",
+  "property_id": "0x02cf1083",
+  "name_record": "0x56ff1d0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT5",
+  "internal_id": "0x1084",
+  "property_id": "0x02cf1084",
+  "name_record": "0x56ff1e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT6",
+  "internal_id": "0x1085",
+  "property_id": "0x02cf1085",
+  "name_record": "0x56ff1f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT7",
+  "internal_id": "0x1086",
+  "property_id": "0x02cf1086",
+  "name_record": "0x56ff200",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT8",
+  "internal_id": "0x1087",
+  "property_id": "0x02cf1087",
+  "name_record": "0x56ff210",
+  "constructors": [
+   "0x3091c78"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT9",
+  "internal_id": "0x1088",
+  "property_id": "0x02cf1088",
+  "name_record": "0x56ff220",
+  "constructors": [
+   "0x3091c9c"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT10",
+  "internal_id": "0x1089",
+  "property_id": "0x02cf1089",
+  "name_record": "0x56ff230",
+  "constructors": [
+   "0x3091cc0"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT11",
+  "internal_id": "0x108a",
+  "property_id": "0x02cf108a",
+  "name_record": "0x56ff240",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT12",
+  "internal_id": "0x108b",
+  "property_id": "0x02cf108b",
+  "name_record": "0x56ff250",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT13",
+  "internal_id": "0x108c",
+  "property_id": "0x02cf108c",
+  "name_record": "0x56ff260",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT14",
+  "internal_id": "0x108d",
+  "property_id": "0x02cf108d",
+  "name_record": "0x56ff270",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT15",
+  "internal_id": "0x108e",
+  "property_id": "0x02cf108e",
+  "name_record": "0x56ff280",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_PPLUT1_LINK_USET_LUT",
+  "internal_id": "0x1090",
+  "property_id": "0x02cf1090",
+  "name_record": "0x56ff820",
+  "constructors": [
+   "0x2f7d094",
+   "0x2fbda9c",
+   "0x2fcb074",
+   "0x2fd88dc",
+   "0x2fefe48",
+   "0x30084cc",
+   "0x301bff4",
+   "0x3032680",
+   "0x304647c",
+   "0x305b754",
+   "0x3087af0",
+   "0x3096280"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_PPLUT1_LINK_USET_LUT",
+  "internal_id": "0x1091",
+  "property_id": "0x02cf1091",
+  "name_record": "0x56ff830",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_PPLUT2_LINK_USET_LUT",
+  "internal_id": "0x1092",
+  "property_id": "0x02cf1092",
+  "name_record": "0x56ff840",
+  "constructors": [
+   "0x2f7d0ec",
+   "0x3008508",
+   "0x30962a4"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_PPLUT2_LINK_USET_LUT",
+  "internal_id": "0x1093",
+  "property_id": "0x02cf1093",
+  "name_record": "0x56ff850",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_PPLUT3_LINK_USET_LUT",
+  "internal_id": "0x1094",
+  "property_id": "0x02cf1094",
+  "name_record": "0x56ff860",
+  "constructors": [
+   "0x2f7d144",
+   "0x3008544",
+   "0x30962cc"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_PPLUT3_LINK_USET_LUT",
+  "internal_id": "0x1095",
+  "property_id": "0x02cf1095",
+  "name_record": "0x56ff870",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_PPLUT4_LINK_USET_LUT",
+  "internal_id": "0x1096",
+  "property_id": "0x02cf1096",
+  "name_record": "0x56ff880",
+  "constructors": [
+   "0x2f7d19c",
+   "0x2fefeec",
+   "0x3008580",
+   "0x30962f0"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_PPLUT4_LINK_USET_LUT",
+  "internal_id": "0x1097",
+  "property_id": "0x02cf1097",
+  "name_record": "0x56ff890",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHUTTER_SPEED_MANUAL_LOCK_STATE",
+  "internal_id": "0x109e",
+  "property_id": "0x02cf109e",
+  "name_record": "0x56fca10",
+  "constructors": [
+   "0x2febf14"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_DELIVERY_IMAGE_QUALITY_SET_RESOLUTION",
+  "internal_id": "0x1131",
+  "property_id": "0x02cf1131",
+  "name_record": "0x56efdc0",
+  "constructors": [
+   "0x2fe27dc",
+   "0x2ffc26c",
+   "0x3026960",
+   "0x3050544",
+   "0x3091f94"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_SHOOTING_TOUCH_FUNCTION_TOUCH_SHUTTER",
+  "internal_id": "0x119b",
+  "property_id": "0x02cf119b",
+  "name_record": "0x56f1b50",
+  "constructors": [
+   "0x2f73c40",
+   "0x3091b3c"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_DRIVE_MODE_DIAL_HI_PLUS_IN_ELECTRIC_SHUTTER",
+  "internal_id": "0x12d5",
+  "property_id": "0x02cf12d5",
+  "name_record": "0x56ee070",
+  "constructors": [
+   "0x2f68314",
+   "0x2fb4e4c",
+   "0x2fc23d0",
+   "0x2fcfc8c",
+   "0x2fdf278",
+   "0x2ff8d0c",
+   "0x300f5f8",
+   "0x30230a8",
+   "0x3039a70",
+   "0x304cfe8",
+   "0x307a4cc",
+   "0x308ccc0"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_DRIVE_MODE_DIAL_HI_PLUS_IN_ELECTRIC_SHUTTER",
+  "internal_id": "0x12d6",
+  "property_id": "0x02cf12d6",
+  "name_record": "0x56ee080",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET16",
+  "internal_id": "0x138e",
+  "property_id": "0x02cf138e",
+  "name_record": "0x56fe930",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET17",
+  "internal_id": "0x138f",
+  "property_id": "0x02cf138f",
+  "name_record": "0x56fe940",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET18",
+  "internal_id": "0x1390",
+  "property_id": "0x02cf1390",
+  "name_record": "0x56fe950",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET19",
+  "internal_id": "0x1391",
+  "property_id": "0x02cf1391",
+  "name_record": "0x56fe960",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET20",
+  "internal_id": "0x1392",
+  "property_id": "0x02cf1392",
+  "name_record": "0x56fe970",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET21",
+  "internal_id": "0x13ab",
+  "property_id": "0x02cf13ab",
+  "name_record": "0x56fe980",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET22",
+  "internal_id": "0x13ac",
+  "property_id": "0x02cf13ac",
+  "name_record": "0x56fe990",
+  "constructors": [
+   "0x3092fa8"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET23",
+  "internal_id": "0x13ad",
+  "property_id": "0x02cf13ad",
+  "name_record": "0x56fe9a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET24",
+  "internal_id": "0x13ae",
+  "property_id": "0x02cf13ae",
+  "name_record": "0x56fe9b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET25",
+  "internal_id": "0x13b3",
+  "property_id": "0x02cf13b3",
+  "name_record": "0x56fe9c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET26",
+  "internal_id": "0x13b9",
+  "property_id": "0x02cf13b9",
+  "name_record": "0x56fe9d0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET27",
+  "internal_id": "0x13ba",
+  "property_id": "0x02cf13ba",
+  "name_record": "0x56fe9e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET28",
+  "internal_id": "0x13bb",
+  "property_id": "0x02cf13bb",
+  "name_record": "0x56fe9f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET29",
+  "internal_id": "0x13bf",
+  "property_id": "0x02cf13bf",
+  "name_record": "0x56fea00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET30",
+  "internal_id": "0x13c1",
+  "property_id": "0x02cf13c1",
+  "name_record": "0x56fea10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET31",
+  "internal_id": "0x13c7",
+  "property_id": "0x02cf13c7",
+  "name_record": "0x56fea20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET32",
+  "internal_id": "0x13cb",
+  "property_id": "0x02cf13cb",
+  "name_record": "0x56fea30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET33",
+  "internal_id": "0x13cc",
+  "property_id": "0x02cf13cc",
+  "name_record": "0x56fea40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET34",
+  "internal_id": "0x13cd",
+  "property_id": "0x02cf13cd",
+  "name_record": "0x56fea50",
+  "constructors": [
+   "0x3093018"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET35",
+  "internal_id": "0x13ce",
+  "property_id": "0x02cf13ce",
+  "name_record": "0x56fea60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET36",
+  "internal_id": "0x13cf",
+  "property_id": "0x02cf13cf",
+  "name_record": "0x56fea70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET37",
+  "internal_id": "0x13d0",
+  "property_id": "0x02cf13d0",
+  "name_record": "0x56fea80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET38",
+  "internal_id": "0x13d1",
+  "property_id": "0x02cf13d1",
+  "name_record": "0x56fea90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET39",
+  "internal_id": "0x13d2",
+  "property_id": "0x02cf13d2",
+  "name_record": "0x56feaa0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET40",
+  "internal_id": "0x13d3",
+  "property_id": "0x02cf13d3",
+  "name_record": "0x56feab0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET41",
+  "internal_id": "0x13d4",
+  "property_id": "0x02cf13d4",
+  "name_record": "0x56feac0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET42",
+  "internal_id": "0x13d5",
+  "property_id": "0x02cf13d5",
+  "name_record": "0x56fead0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET43",
+  "internal_id": "0x13d6",
+  "property_id": "0x02cf13d6",
+  "name_record": "0x56feae0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET44",
+  "internal_id": "0x13d7",
+  "property_id": "0x02cf13d7",
+  "name_record": "0x56feaf0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET45",
+  "internal_id": "0x13d8",
+  "property_id": "0x02cf13d8",
+  "name_record": "0x56feb00",
+  "constructors": [
+   "0x309303c"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET46",
+  "internal_id": "0x13da",
+  "property_id": "0x02cf13da",
+  "name_record": "0x56feb10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET47",
+  "internal_id": "0x13db",
+  "property_id": "0x02cf13db",
+  "name_record": "0x56feb20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET48",
+  "internal_id": "0x13dc",
+  "property_id": "0x02cf13dc",
+  "name_record": "0x56feb30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_AE_LEVEL_OFFSET49",
+  "internal_id": "0x13dd",
+  "property_id": "0x02cf13dd",
+  "name_record": "0x56feb40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT16",
+  "internal_id": "0x13de",
+  "property_id": "0x02cf13de",
+  "name_record": "0x56fec50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT17",
+  "internal_id": "0x13df",
+  "property_id": "0x02cf13df",
+  "name_record": "0x56fec60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT18",
+  "internal_id": "0x13e0",
+  "property_id": "0x02cf13e0",
+  "name_record": "0x56fec70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT19",
+  "internal_id": "0x13e1",
+  "property_id": "0x02cf13e1",
+  "name_record": "0x56fec80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT20",
+  "internal_id": "0x13e2",
+  "property_id": "0x02cf13e2",
+  "name_record": "0x56fec90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT21",
+  "internal_id": "0x13e3",
+  "property_id": "0x02cf13e3",
+  "name_record": "0x56feca0",
+  "constructors": [
+   "0x3093060"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT22",
+  "internal_id": "0x13e4",
+  "property_id": "0x02cf13e4",
+  "name_record": "0x56fecb0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT23",
+  "internal_id": "0x13e5",
+  "property_id": "0x02cf13e5",
+  "name_record": "0x56fecc0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT24",
+  "internal_id": "0x13e6",
+  "property_id": "0x02cf13e6",
+  "name_record": "0x56fecd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT25",
+  "internal_id": "0x13e7",
+  "property_id": "0x02cf13e7",
+  "name_record": "0x56fece0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT26",
+  "internal_id": "0x13e8",
+  "property_id": "0x02cf13e8",
+  "name_record": "0x56fecf0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT27",
+  "internal_id": "0x13e9",
+  "property_id": "0x02cf13e9",
+  "name_record": "0x56fed00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT28",
+  "internal_id": "0x13ea",
+  "property_id": "0x02cf13ea",
+  "name_record": "0x56fed10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT29",
+  "internal_id": "0x13eb",
+  "property_id": "0x02cf13eb",
+  "name_record": "0x56fed20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT30",
+  "internal_id": "0x13ec",
+  "property_id": "0x02cf13ec",
+  "name_record": "0x56fed30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT31",
+  "internal_id": "0x13ed",
+  "property_id": "0x02cf13ed",
+  "name_record": "0x56fed40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT32",
+  "internal_id": "0x13fb",
+  "property_id": "0x02cf13fb",
+  "name_record": "0x56fed50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT33",
+  "internal_id": "0x13fc",
+  "property_id": "0x02cf13fc",
+  "name_record": "0x56fed60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT34",
+  "internal_id": "0x1415",
+  "property_id": "0x02cf1415",
+  "name_record": "0x56fed70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT35",
+  "internal_id": "0x1416",
+  "property_id": "0x02cf1416",
+  "name_record": "0x56fed80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT36",
+  "internal_id": "0x1417",
+  "property_id": "0x02cf1417",
+  "name_record": "0x56fed90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT37",
+  "internal_id": "0x1418",
+  "property_id": "0x02cf1418",
+  "name_record": "0x56feda0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT38",
+  "internal_id": "0x1419",
+  "property_id": "0x02cf1419",
+  "name_record": "0x56fedb0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT39",
+  "internal_id": "0x141a",
+  "property_id": "0x02cf141a",
+  "name_record": "0x56fedc0",
+  "constructors": [
+   "0x3093114"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT40",
+  "internal_id": "0x141b",
+  "property_id": "0x02cf141b",
+  "name_record": "0x56fedd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT41",
+  "internal_id": "0x141c",
+  "property_id": "0x02cf141c",
+  "name_record": "0x56fede0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT42",
+  "internal_id": "0x141d",
+  "property_id": "0x02cf141d",
+  "name_record": "0x56fedf0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT43",
+  "internal_id": "0x141e",
+  "property_id": "0x02cf141e",
+  "name_record": "0x56fee00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT44",
+  "internal_id": "0x141f",
+  "property_id": "0x02cf141f",
+  "name_record": "0x56fee10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT45",
+  "internal_id": "0x1420",
+  "property_id": "0x02cf1420",
+  "name_record": "0x56fee20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT46",
+  "internal_id": "0x1421",
+  "property_id": "0x02cf1421",
+  "name_record": "0x56fee30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT47",
+  "internal_id": "0x1422",
+  "property_id": "0x02cf1422",
+  "name_record": "0x56fee40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT48",
+  "internal_id": "0x1423",
+  "property_id": "0x02cf1423",
+  "name_record": "0x56fee50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_EXIST_USER_LUT49",
+  "internal_id": "0x1424",
+  "property_id": "0x02cf1424",
+  "name_record": "0x56fee60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID16",
+  "internal_id": "0x1425",
+  "property_id": "0x02cf1425",
+  "name_record": "0x56fef70",
+  "constructors": [
+   "0x3093138"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID17",
+  "internal_id": "0x1426",
+  "property_id": "0x02cf1426",
+  "name_record": "0x56fef80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID18",
+  "internal_id": "0x1427",
+  "property_id": "0x02cf1427",
+  "name_record": "0x56fef90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID19",
+  "internal_id": "0x1428",
+  "property_id": "0x02cf1428",
+  "name_record": "0x56fefa0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID20",
+  "internal_id": "0x1429",
+  "property_id": "0x02cf1429",
+  "name_record": "0x56fefb0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID21",
+  "internal_id": "0x142a",
+  "property_id": "0x02cf142a",
+  "name_record": "0x56fefc0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID22",
+  "internal_id": "0x142b",
+  "property_id": "0x02cf142b",
+  "name_record": "0x56fefd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID23",
+  "internal_id": "0x142c",
+  "property_id": "0x02cf142c",
+  "name_record": "0x56fefe0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID24",
+  "internal_id": "0x142d",
+  "property_id": "0x02cf142d",
+  "name_record": "0x56feff0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID25",
+  "internal_id": "0x142e",
+  "property_id": "0x02cf142e",
+  "name_record": "0x56ff000",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID26",
+  "internal_id": "0x142f",
+  "property_id": "0x02cf142f",
+  "name_record": "0x56ff010",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID27",
+  "internal_id": "0x1430",
+  "property_id": "0x02cf1430",
+  "name_record": "0x56ff020",
+  "constructors": [
+   "0x309315c"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID28",
+  "internal_id": "0x1431",
+  "property_id": "0x02cf1431",
+  "name_record": "0x56ff030",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID29",
+  "internal_id": "0x1432",
+  "property_id": "0x02cf1432",
+  "name_record": "0x56ff040",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID30",
+  "internal_id": "0x1433",
+  "property_id": "0x02cf1433",
+  "name_record": "0x56ff050",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID31",
+  "internal_id": "0x1434",
+  "property_id": "0x02cf1434",
+  "name_record": "0x56ff060",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID32",
+  "internal_id": "0x1435",
+  "property_id": "0x02cf1435",
+  "name_record": "0x56ff070",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID33",
+  "internal_id": "0x1436",
+  "property_id": "0x02cf1436",
+  "name_record": "0x56ff080",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID34",
+  "internal_id": "0x1437",
+  "property_id": "0x02cf1437",
+  "name_record": "0x56ff090",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID35",
+  "internal_id": "0x1438",
+  "property_id": "0x02cf1438",
+  "name_record": "0x56ff0a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID36",
+  "internal_id": "0x1439",
+  "property_id": "0x02cf1439",
+  "name_record": "0x56ff0b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID37",
+  "internal_id": "0x143a",
+  "property_id": "0x02cf143a",
+  "name_record": "0x56ff0c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID38",
+  "internal_id": "0x143b",
+  "property_id": "0x02cf143b",
+  "name_record": "0x56ff0d0",
+  "constructors": [
+   "0x3093180"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID39",
+  "internal_id": "0x143c",
+  "property_id": "0x02cf143c",
+  "name_record": "0x56ff0e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID40",
+  "internal_id": "0x143d",
+  "property_id": "0x02cf143d",
+  "name_record": "0x56ff0f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID41",
+  "internal_id": "0x143e",
+  "property_id": "0x02cf143e",
+  "name_record": "0x56ff100",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID42",
+  "internal_id": "0x143f",
+  "property_id": "0x02cf143f",
+  "name_record": "0x56ff110",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID43",
+  "internal_id": "0x1440",
+  "property_id": "0x02cf1440",
+  "name_record": "0x56ff120",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID44",
+  "internal_id": "0x1441",
+  "property_id": "0x02cf1441",
+  "name_record": "0x56ff130",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID45",
+  "internal_id": "0x1442",
+  "property_id": "0x02cf1442",
+  "name_record": "0x56ff140",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID46",
+  "internal_id": "0x1443",
+  "property_id": "0x02cf1443",
+  "name_record": "0x56ff150",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID47",
+  "internal_id": "0x1444",
+  "property_id": "0x02cf1444",
+  "name_record": "0x56ff160",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID48",
+  "internal_id": "0x1445",
+  "property_id": "0x02cf1445",
+  "name_record": "0x56ff170",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_FILE_ID49",
+  "internal_id": "0x1446",
+  "property_id": "0x02cf1446",
+  "name_record": "0x56ff180",
+  "constructors": [
+   "0x30931a4"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT16",
+  "internal_id": "0x1447",
+  "property_id": "0x02cf1447",
+  "name_record": "0x56ff290",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT17",
+  "internal_id": "0x1448",
+  "property_id": "0x02cf1448",
+  "name_record": "0x56ff2a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT18",
+  "internal_id": "0x1449",
+  "property_id": "0x02cf1449",
+  "name_record": "0x56ff2b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT19",
+  "internal_id": "0x144a",
+  "property_id": "0x02cf144a",
+  "name_record": "0x56ff2c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT20",
+  "internal_id": "0x144b",
+  "property_id": "0x02cf144b",
+  "name_record": "0x56ff2d0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT21",
+  "internal_id": "0x144c",
+  "property_id": "0x02cf144c",
+  "name_record": "0x56ff2e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT22",
+  "internal_id": "0x144d",
+  "property_id": "0x02cf144d",
+  "name_record": "0x56ff2f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT23",
+  "internal_id": "0x144e",
+  "property_id": "0x02cf144e",
+  "name_record": "0x56ff300",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT24",
+  "internal_id": "0x144f",
+  "property_id": "0x02cf144f",
+  "name_record": "0x56ff310",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT25",
+  "internal_id": "0x1450",
+  "property_id": "0x02cf1450",
+  "name_record": "0x56ff320",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT26",
+  "internal_id": "0x1451",
+  "property_id": "0x02cf1451",
+  "name_record": "0x56ff330",
+  "constructors": [
+   "0x30931c8"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT27",
+  "internal_id": "0x1452",
+  "property_id": "0x02cf1452",
+  "name_record": "0x56ff340",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT28",
+  "internal_id": "0x1453",
+  "property_id": "0x02cf1453",
+  "name_record": "0x56ff350",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT29",
+  "internal_id": "0x1454",
+  "property_id": "0x02cf1454",
+  "name_record": "0x56ff360",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM0",
+  "internal_id": "0x1455",
+  "property_id": "0x02cf1455",
+  "name_record": "0x56ff4b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM1",
+  "internal_id": "0x1456",
+  "property_id": "0x02cf1456",
+  "name_record": "0x56ff4c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM2",
+  "internal_id": "0x1457",
+  "property_id": "0x02cf1457",
+  "name_record": "0x56ff4d0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM3",
+  "internal_id": "0x1458",
+  "property_id": "0x02cf1458",
+  "name_record": "0x56ff4e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM4",
+  "internal_id": "0x1459",
+  "property_id": "0x02cf1459",
+  "name_record": "0x56ff4f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM5",
+  "internal_id": "0x145a",
+  "property_id": "0x02cf145a",
+  "name_record": "0x56ff500",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM6",
+  "internal_id": "0x145b",
+  "property_id": "0x02cf145b",
+  "name_record": "0x56ff510",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM7",
+  "internal_id": "0x145c",
+  "property_id": "0x02cf145c",
+  "name_record": "0x56ff520",
+  "constructors": [
+   "0x30931ec"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM8",
+  "internal_id": "0x145d",
+  "property_id": "0x02cf145d",
+  "name_record": "0x56ff530",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM9",
+  "internal_id": "0x145e",
+  "property_id": "0x02cf145e",
+  "name_record": "0x56ff540",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM10",
+  "internal_id": "0x145f",
+  "property_id": "0x02cf145f",
+  "name_record": "0x56ff550",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM11",
+  "internal_id": "0x1460",
+  "property_id": "0x02cf1460",
+  "name_record": "0x56ff560",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM12",
+  "internal_id": "0x1461",
+  "property_id": "0x02cf1461",
+  "name_record": "0x56ff570",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM13",
+  "internal_id": "0x1462",
+  "property_id": "0x02cf1462",
+  "name_record": "0x56ff580",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM14",
+  "internal_id": "0x1463",
+  "property_id": "0x02cf1463",
+  "name_record": "0x56ff590",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM15",
+  "internal_id": "0x1464",
+  "property_id": "0x02cf1464",
+  "name_record": "0x56ff5a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT30",
+  "internal_id": "0x1466",
+  "property_id": "0x02cf1466",
+  "name_record": "0x56ff370",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT31",
+  "internal_id": "0x1467",
+  "property_id": "0x02cf1467",
+  "name_record": "0x56ff380",
+  "constructors": [
+   "0x3093210"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT32",
+  "internal_id": "0x1468",
+  "property_id": "0x02cf1468",
+  "name_record": "0x56ff390",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT33",
+  "internal_id": "0x1469",
+  "property_id": "0x02cf1469",
+  "name_record": "0x56ff3a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT34",
+  "internal_id": "0x146a",
+  "property_id": "0x02cf146a",
+  "name_record": "0x56ff3b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT35",
+  "internal_id": "0x146b",
+  "property_id": "0x02cf146b",
+  "name_record": "0x56ff3c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT36",
+  "internal_id": "0x146c",
+  "property_id": "0x02cf146c",
+  "name_record": "0x56ff3d0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT37",
+  "internal_id": "0x146d",
+  "property_id": "0x02cf146d",
+  "name_record": "0x56ff3e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT38",
+  "internal_id": "0x146e",
+  "property_id": "0x02cf146e",
+  "name_record": "0x56ff3f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT39",
+  "internal_id": "0x146f",
+  "property_id": "0x02cf146f",
+  "name_record": "0x56ff400",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT40",
+  "internal_id": "0x1470",
+  "property_id": "0x02cf1470",
+  "name_record": "0x56ff410",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT41",
+  "internal_id": "0x1471",
+  "property_id": "0x02cf1471",
+  "name_record": "0x56ff420",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT42",
+  "internal_id": "0x147a",
+  "property_id": "0x02cf147a",
+  "name_record": "0x56ff430",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT43",
+  "internal_id": "0x147b",
+  "property_id": "0x02cf147b",
+  "name_record": "0x56ff440",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_OSD_HEIGHT",
+  "internal_id": "0x1487",
+  "property_id": "0x02cf1487",
+  "name_record": "0x56ebb00",
+  "constructors": [
+   "0x2fb22ec",
+   "0x2fbf858",
+   "0x2fcd12c",
+   "0x2fdb9fc"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_OSD_HEIGHT",
+  "internal_id": "0x1488",
+  "property_id": "0x02cf1488",
+  "name_record": "0x56ebb10",
+  "constructors": [
+   "0x309327c"
+  ]
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_1_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x148b",
+  "property_id": "0x02cf148b",
+  "name_record": "0x56ebcc0",
+  "constructors": [
+   "0x2fb2590",
+   "0x2fbfb04",
+   "0x2fcd3d0",
+   "0x2fdbcd8"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_1_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x148c",
+  "property_id": "0x02cf148c",
+  "name_record": "0x56ebcd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_2_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x148f",
+  "property_id": "0x02cf148f",
+  "name_record": "0x56ebd00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_2_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x1490",
+  "property_id": "0x02cf1490",
+  "name_record": "0x56ebd10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_3_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x1493",
+  "property_id": "0x02cf1493",
+  "name_record": "0x56ebd40",
+  "constructors": [
+   "0x30932a0"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_3_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x1494",
+  "property_id": "0x02cf1494",
+  "name_record": "0x56ebd50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_1_OSD_HEIGHT",
+  "internal_id": "0x1497",
+  "property_id": "0x02cf1497",
+  "name_record": "0x56ec0f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_1_OSD_HEIGHT",
+  "internal_id": "0x1498",
+  "property_id": "0x02cf1498",
+  "name_record": "0x56ec100",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_2_OSD_HEIGHT",
+  "internal_id": "0x149b",
+  "property_id": "0x02cf149b",
+  "name_record": "0x56ec130",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_2_OSD_HEIGHT",
+  "internal_id": "0x149c",
+  "property_id": "0x02cf149c",
+  "name_record": "0x56ec140",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_3_OSD_HEIGHT",
+  "internal_id": "0x149f",
+  "property_id": "0x02cf149f",
+  "name_record": "0x56ec170",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_3_OSD_HEIGHT",
+  "internal_id": "0x14a0",
+  "property_id": "0x02cf14a0",
+  "name_record": "0x56ec180",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_1_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x14a3",
+  "property_id": "0x02cf14a3",
+  "name_record": "0x56ec1b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_1_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x14a4",
+  "property_id": "0x02cf14a4",
+  "name_record": "0x56ec1c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_2_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x14a7",
+  "property_id": "0x02cf14a7",
+  "name_record": "0x56ec1f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_2_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x14a8",
+  "property_id": "0x02cf14a8",
+  "name_record": "0x56ec200",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_3_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x14ab",
+  "property_id": "0x02cf14ab",
+  "name_record": "0x56ec230",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_REGISTRATION_AUTOFOCUS_AREA_CUSTOM_3_FOR_RESTORE_OSD_HEIGHT",
+  "internal_id": "0x14ac",
+  "property_id": "0x02cf14ac",
+  "name_record": "0x56ec240",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_YUV_HEIGHT",
+  "internal_id": "0x14af",
+  "property_id": "0x02cf14af",
+  "name_record": "0x56ebac0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_YUV_HEIGHT",
+  "internal_id": "0x14b0",
+  "property_id": "0x02cf14b0",
+  "name_record": "0x56ebad0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_1_YUV_HEIGHT",
+  "internal_id": "0x14b3",
+  "property_id": "0x02cf14b3",
+  "name_record": "0x56ebb40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_1_YUV_HEIGHT",
+  "internal_id": "0x14b4",
+  "property_id": "0x02cf14b4",
+  "name_record": "0x56ebb50",
+  "constructors": [
+   "0x309330c"
+  ]
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_2_YUV_HEIGHT",
+  "internal_id": "0x14b7",
+  "property_id": "0x02cf14b7",
+  "name_record": "0x56ebb80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_2_YUV_HEIGHT",
+  "internal_id": "0x14b8",
+  "property_id": "0x02cf14b8",
+  "name_record": "0x56ebb90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_3_YUV_HEIGHT",
+  "internal_id": "0x14bb",
+  "property_id": "0x02cf14bb",
+  "name_record": "0x56ebbc0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_3_YUV_HEIGHT",
+  "internal_id": "0x14bc",
+  "property_id": "0x02cf14bc",
+  "name_record": "0x56ebbd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_1_YUV_DEFAULT_HEIGHT",
+  "internal_id": "0x14bf",
+  "property_id": "0x02cf14bf",
+  "name_record": "0x56ebc00",
+  "constructors": [
+   "0x2fbf9f0"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_1_YUV_DEFAULT_HEIGHT",
+  "internal_id": "0x14c0",
+  "property_id": "0x02cf14c0",
+  "name_record": "0x56ebc10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_2_YUV_DEFAULT_HEIGHT",
+  "internal_id": "0x14c3",
+  "property_id": "0x02cf14c3",
+  "name_record": "0x56ebc40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_2_YUV_DEFAULT_HEIGHT",
+  "internal_id": "0x14c4",
+  "property_id": "0x02cf14c4",
+  "name_record": "0x56ebc50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_AUTOFOCUS_AREA_CUSTOM_3_YUV_DEFAULT_HEIGHT",
+  "internal_id": "0x14c7",
+  "property_id": "0x02cf14c7",
+  "name_record": "0x56ebc80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_MR_AUTOFOCUS_AREA_CUSTOM_3_YUV_DEFAULT_HEIGHT",
+  "internal_id": "0x14c8",
+  "property_id": "0x02cf14c8",
+  "name_record": "0x56ebc90",
+  "constructors": [
+   "0x3093330"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT44",
+  "internal_id": "0x1599",
+  "property_id": "0x02cf1599",
+  "name_record": "0x56ff450",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT45",
+  "internal_id": "0x159a",
+  "property_id": "0x02cf159a",
+  "name_record": "0x56ff460",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT46",
+  "internal_id": "0x159b",
+  "property_id": "0x02cf159b",
+  "name_record": "0x56ff470",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT47",
+  "internal_id": "0x159c",
+  "property_id": "0x02cf159c",
+  "name_record": "0x56ff480",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT48",
+  "internal_id": "0x159d",
+  "property_id": "0x02cf159d",
+  "name_record": "0x56ff490",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_INPUT_GAMUT49",
+  "internal_id": "0x159e",
+  "property_id": "0x02cf159e",
+  "name_record": "0x56ff4a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_MODE_SHUTTER",
+  "internal_id": "0x15a5",
+  "property_id": "0x02cf15a5",
+  "name_record": "0x56eed60",
+  "constructors": [
+   "0x2f6a784",
+   "0x308dbb8"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_MODE_SHUTTER",
+  "internal_id": "0x15a6",
+  "property_id": "0x02cf15a6",
+  "name_record": "0x56eed70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_SHUTTER_ANGLE",
+  "internal_id": "0x15a7",
+  "property_id": "0x02cf15a7",
+  "name_record": "0x56eeda0",
+  "constructors": [
+   "0x2f6a834",
+   "0x2fb6210",
+   "0x2fc37a4",
+   "0x2fd1050",
+   "0x2fe0730",
+   "0x2ffa1c0",
+   "0x3010ab0",
+   "0x30246b4",
+   "0x303af28",
+   "0x304e49c",
+   "0x307ba98",
+   "0x308dc00"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_SHUTTER_ANGLE",
+  "internal_id": "0x15a8",
+  "property_id": "0x02cf15a8",
+  "name_record": "0x56eedb0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM16",
+  "internal_id": "0x160d",
+  "property_id": "0x02cf160d",
+  "name_record": "0x56ff5b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM17",
+  "internal_id": "0x160e",
+  "property_id": "0x02cf160e",
+  "name_record": "0x56ff5c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM18",
+  "internal_id": "0x160f",
+  "property_id": "0x02cf160f",
+  "name_record": "0x56ff5d0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM19",
+  "internal_id": "0x1610",
+  "property_id": "0x02cf1610",
+  "name_record": "0x56ff5e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM20",
+  "internal_id": "0x1611",
+  "property_id": "0x02cf1611",
+  "name_record": "0x56ff5f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM21",
+  "internal_id": "0x1612",
+  "property_id": "0x02cf1612",
+  "name_record": "0x56ff600",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM22",
+  "internal_id": "0x1613",
+  "property_id": "0x02cf1613",
+  "name_record": "0x56ff610",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM23",
+  "internal_id": "0x1614",
+  "property_id": "0x02cf1614",
+  "name_record": "0x56ff620",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM24",
+  "internal_id": "0x1615",
+  "property_id": "0x02cf1615",
+  "name_record": "0x56ff630",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM25",
+  "internal_id": "0x1616",
+  "property_id": "0x02cf1616",
+  "name_record": "0x56ff640",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM26",
+  "internal_id": "0x1617",
+  "property_id": "0x02cf1617",
+  "name_record": "0x56ff650",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM27",
+  "internal_id": "0x1618",
+  "property_id": "0x02cf1618",
+  "name_record": "0x56ff660",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM28",
+  "internal_id": "0x1619",
+  "property_id": "0x02cf1619",
+  "name_record": "0x56ff670",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM29",
+  "internal_id": "0x161a",
+  "property_id": "0x02cf161a",
+  "name_record": "0x56ff680",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM30",
+  "internal_id": "0x161b",
+  "property_id": "0x02cf161b",
+  "name_record": "0x56ff690",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM31",
+  "internal_id": "0x161c",
+  "property_id": "0x02cf161c",
+  "name_record": "0x56ff6a0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM32",
+  "internal_id": "0x161d",
+  "property_id": "0x02cf161d",
+  "name_record": "0x56ff6b0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM33",
+  "internal_id": "0x161e",
+  "property_id": "0x02cf161e",
+  "name_record": "0x56ff6c0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM34",
+  "internal_id": "0x161f",
+  "property_id": "0x02cf161f",
+  "name_record": "0x56ff6d0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM35",
+  "internal_id": "0x1620",
+  "property_id": "0x02cf1620",
+  "name_record": "0x56ff6e0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM36",
+  "internal_id": "0x1621",
+  "property_id": "0x02cf1621",
+  "name_record": "0x56ff6f0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM37",
+  "internal_id": "0x1622",
+  "property_id": "0x02cf1622",
+  "name_record": "0x56ff700",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM38",
+  "internal_id": "0x1623",
+  "property_id": "0x02cf1623",
+  "name_record": "0x56ff710",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM39",
+  "internal_id": "0x1624",
+  "property_id": "0x02cf1624",
+  "name_record": "0x56ff720",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM40",
+  "internal_id": "0x1625",
+  "property_id": "0x02cf1625",
+  "name_record": "0x56ff730",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM41",
+  "internal_id": "0x1626",
+  "property_id": "0x02cf1626",
+  "name_record": "0x56ff740",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM42",
+  "internal_id": "0x1627",
+  "property_id": "0x02cf1627",
+  "name_record": "0x56ff750",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM43",
+  "internal_id": "0x1628",
+  "property_id": "0x02cf1628",
+  "name_record": "0x56ff760",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM44",
+  "internal_id": "0x1629",
+  "property_id": "0x02cf1629",
+  "name_record": "0x56ff770",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM45",
+  "internal_id": "0x162a",
+  "property_id": "0x02cf162a",
+  "name_record": "0x56ff780",
+  "constructors": [
+   "0x3093478"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM46",
+  "internal_id": "0x162b",
+  "property_id": "0x02cf162b",
+  "name_record": "0x56ff790",
+  "constructors": [
+   "0x309349c"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM47",
+  "internal_id": "0x162c",
+  "property_id": "0x02cf162c",
+  "name_record": "0x56ff7a0",
+  "constructors": [
+   "0x30934c0"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM48",
+  "internal_id": "0x162d",
+  "property_id": "0x02cf162d",
+  "name_record": "0x56ff7b0",
+  "constructors": [
+   "0x30934e4"
+  ]
+ },
+ {
+  "name": "BKID_APP_USER_LUT_ATTR_OUTPUT_PROCAM49",
+  "internal_id": "0x162e",
+  "property_id": "0x02cf162e",
+  "name_record": "0x56ff7c0",
+  "constructors": [
+   "0x3093508"
+  ]
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_STILL_SHUTTER_TYPE0",
+  "internal_id": "0x1652",
+  "property_id": "0x02cf1652",
+  "name_record": "0x56f0f30",
+  "constructors": [
+   "0x2f71e54",
+   "0x2fe51f8",
+   "0x2ffeb60",
+   "0x3014e78",
+   "0x30294d4",
+   "0x303f2dc",
+   "0x3052e30",
+   "0x30802e4",
+   "0x3090df4"
+  ]
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_STILL_SHUTTER_TYPE1",
+  "internal_id": "0x1653",
+  "property_id": "0x02cf1653",
+  "name_record": "0x56f0f40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_STILL_SHUTTER_TYPE2",
+  "internal_id": "0x1654",
+  "property_id": "0x02cf1654",
+  "name_record": "0x56f0f50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_STILL_SHUTTER_TYPE3",
+  "internal_id": "0x1655",
+  "property_id": "0x02cf1655",
+  "name_record": "0x56f0f60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_STILL_SHUTTER_TYPE_AVAILABLE0",
+  "internal_id": "0x1656",
+  "property_id": "0x02cf1656",
+  "name_record": "0x56ec650",
+  "constructors": [
+   "0x2f640c0",
+   "0x2fdcac0",
+   "0x2ff65ec",
+   "0x300cf24",
+   "0x30206d4",
+   "0x303739c",
+   "0x304a8c8",
+   "0x3077b90",
+   "0x308b018"
+  ]
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_STILL_SHUTTER_TYPE_AVAILABLE1",
+  "internal_id": "0x1657",
+  "property_id": "0x02cf1657",
+  "name_record": "0x56ec660",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_STILL_SHUTTER_TYPE_AVAILABLE2",
+  "internal_id": "0x1658",
+  "property_id": "0x02cf1658",
+  "name_record": "0x56ec670",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SHOOT_SET_REGISTRATION_STILL_SHUTTER_TYPE_AVAILABLE3",
+  "internal_id": "0x1659",
+  "property_id": "0x02cf1659",
+  "name_record": "0x56ec680",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_SETTING_SHOT_MARK_W_SHUTTER",
+  "internal_id": "0x1716",
+  "property_id": "0x02cf1716",
+  "name_record": "0x56f0660",
+  "constructors": [
+   "0x2f6fbdc",
+   "0x2fe3bf8",
+   "0x2ffd5c8",
+   "0x30139d0",
+   "0x3027e04",
+   "0x303de3c",
+   "0x305189c",
+   "0x307ecd8",
+   "0x308feb8"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ0",
+  "internal_id": "0x178b",
+  "property_id": "0x02cf178b",
+  "name_record": "0x56fca60",
+  "constructors": [
+   "0x2fec040"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ1",
+  "internal_id": "0x178c",
+  "property_id": "0x02cf178c",
+  "name_record": "0x56fca70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ2",
+  "internal_id": "0x1827",
+  "property_id": "0x02cf1827",
+  "name_record": "0x56fca80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ3",
+  "internal_id": "0x1828",
+  "property_id": "0x02cf1828",
+  "name_record": "0x56fca90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ4",
+  "internal_id": "0x1829",
+  "property_id": "0x02cf1829",
+  "name_record": "0x56fcaa0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ5",
+  "internal_id": "0x182a",
+  "property_id": "0x02cf182a",
+  "name_record": "0x56fcab0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ6",
+  "internal_id": "0x182b",
+  "property_id": "0x02cf182b",
+  "name_record": "0x56fcac0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ7",
+  "internal_id": "0x182c",
+  "property_id": "0x02cf182c",
+  "name_record": "0x56fcad0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ8",
+  "internal_id": "0x182d",
+  "property_id": "0x02cf182d",
+  "name_record": "0x56fcae0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ9",
+  "internal_id": "0x182e",
+  "property_id": "0x02cf182e",
+  "name_record": "0x56fcaf0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ10",
+  "internal_id": "0x182f",
+  "property_id": "0x02cf182f",
+  "name_record": "0x56fcb00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ11",
+  "internal_id": "0x1830",
+  "property_id": "0x02cf1830",
+  "name_record": "0x56fcb10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ12",
+  "internal_id": "0x1831",
+  "property_id": "0x02cf1831",
+  "name_record": "0x56fcb20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ13",
+  "internal_id": "0x1832",
+  "property_id": "0x02cf1832",
+  "name_record": "0x56fcb30",
+  "constructors": [
+   "0x3093ccc"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ14",
+  "internal_id": "0x1834",
+  "property_id": "0x02cf1834",
+  "name_record": "0x56fcb40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ15",
+  "internal_id": "0x1835",
+  "property_id": "0x02cf1835",
+  "name_record": "0x56fcb50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IMPORT_LUT_HQ_CONVERSION",
+  "internal_id": "0x1836",
+  "property_id": "0x02cf1836",
+  "name_record": "0x56fcd80",
+  "constructors": [
+   "0x2fec07c"
+  ]
+ },
+ {
+  "name": "BKID_APP_SETTING_STILL_LOG_SHOOTING",
+  "internal_id": "0x190f",
+  "property_id": "0x02cf190f",
+  "name_record": "0x56edac0",
+  "constructors": [
+   "0x2f670dc",
+   "0x308c544"
+  ]
+ },
+ {
+  "name": "BKID_APP_MR_SETTING_STILL_LOG_SHOOTING",
+  "internal_id": "0x1910",
+  "property_id": "0x02cf1910",
+  "name_record": "0x56edad0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_FLAG_TO_NOT_DISPLAY_GUIDE_CAUTION_FOR_STILL_LOG_SHOOTING_SETTING",
+  "internal_id": "0x1926",
+  "property_id": "0x02cf1926",
+  "name_record": "0x5703740",
+  "constructors": [
+   "0x2ff3f7c"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ16",
+  "internal_id": "0x1a02",
+  "property_id": "0x02cf1a02",
+  "name_record": "0x56fcb60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ17",
+  "internal_id": "0x1a03",
+  "property_id": "0x02cf1a03",
+  "name_record": "0x56fcb70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ18",
+  "internal_id": "0x1a04",
+  "property_id": "0x02cf1a04",
+  "name_record": "0x56fcb80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ19",
+  "internal_id": "0x1a05",
+  "property_id": "0x02cf1a05",
+  "name_record": "0x56fcb90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ20",
+  "internal_id": "0x1a06",
+  "property_id": "0x02cf1a06",
+  "name_record": "0x56fcba0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ21",
+  "internal_id": "0x1a07",
+  "property_id": "0x02cf1a07",
+  "name_record": "0x56fcbb0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ22",
+  "internal_id": "0x1a08",
+  "property_id": "0x02cf1a08",
+  "name_record": "0x56fcbc0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ23",
+  "internal_id": "0x1a09",
+  "property_id": "0x02cf1a09",
+  "name_record": "0x56fcbd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ24",
+  "internal_id": "0x1a0a",
+  "property_id": "0x02cf1a0a",
+  "name_record": "0x56fcbe0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ25",
+  "internal_id": "0x1a0b",
+  "property_id": "0x02cf1a0b",
+  "name_record": "0x56fcbf0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ26",
+  "internal_id": "0x1a0c",
+  "property_id": "0x02cf1a0c",
+  "name_record": "0x56fcc00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ27",
+  "internal_id": "0x1a0d",
+  "property_id": "0x02cf1a0d",
+  "name_record": "0x56fcc10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ28",
+  "internal_id": "0x1a0e",
+  "property_id": "0x02cf1a0e",
+  "name_record": "0x56fcc20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ29",
+  "internal_id": "0x1a0f",
+  "property_id": "0x02cf1a0f",
+  "name_record": "0x56fcc30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ30",
+  "internal_id": "0x1a10",
+  "property_id": "0x02cf1a10",
+  "name_record": "0x56fcc40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ31",
+  "internal_id": "0x1a11",
+  "property_id": "0x02cf1a11",
+  "name_record": "0x56fcc50",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ32",
+  "internal_id": "0x1a12",
+  "property_id": "0x02cf1a12",
+  "name_record": "0x56fcc60",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ33",
+  "internal_id": "0x1a13",
+  "property_id": "0x02cf1a13",
+  "name_record": "0x56fcc70",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ34",
+  "internal_id": "0x1a14",
+  "property_id": "0x02cf1a14",
+  "name_record": "0x56fcc80",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ35",
+  "internal_id": "0x1a15",
+  "property_id": "0x02cf1a15",
+  "name_record": "0x56fcc90",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ36",
+  "internal_id": "0x1a16",
+  "property_id": "0x02cf1a16",
+  "name_record": "0x56fcca0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ37",
+  "internal_id": "0x1a17",
+  "property_id": "0x02cf1a17",
+  "name_record": "0x56fccb0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ38",
+  "internal_id": "0x1a18",
+  "property_id": "0x02cf1a18",
+  "name_record": "0x56fccc0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ39",
+  "internal_id": "0x1a19",
+  "property_id": "0x02cf1a19",
+  "name_record": "0x56fccd0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ40",
+  "internal_id": "0x1a1a",
+  "property_id": "0x02cf1a1a",
+  "name_record": "0x56fcce0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ41",
+  "internal_id": "0x1a1b",
+  "property_id": "0x02cf1a1b",
+  "name_record": "0x56fccf0",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ42",
+  "internal_id": "0x1a1c",
+  "property_id": "0x02cf1a1c",
+  "name_record": "0x56fcd00",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ43",
+  "internal_id": "0x1a1d",
+  "property_id": "0x02cf1a1d",
+  "name_record": "0x56fcd10",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ44",
+  "internal_id": "0x1a1e",
+  "property_id": "0x02cf1a1e",
+  "name_record": "0x56fcd20",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ45",
+  "internal_id": "0x1a1f",
+  "property_id": "0x02cf1a1f",
+  "name_record": "0x56fcd30",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ46",
+  "internal_id": "0x1a20",
+  "property_id": "0x02cf1a20",
+  "name_record": "0x56fcd40",
+  "constructors": []
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ47",
+  "internal_id": "0x1a21",
+  "property_id": "0x02cf1a21",
+  "name_record": "0x56fcd50",
+  "constructors": [
+   "0x309495c"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ48",
+  "internal_id": "0x1a22",
+  "property_id": "0x02cf1a22",
+  "name_record": "0x56fcd60",
+  "constructors": [
+   "0x3094980"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_IMPORTED_LUT_HQ49",
+  "internal_id": "0x1a23",
+  "property_id": "0x02cf1a23",
+  "name_record": "0x56fcd70",
+  "constructors": [
+   "0x30949a4"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_SWITCHING_SHUTTER_HALF_PRESS_AUTO1",
+  "internal_id": "0x1a68",
+  "property_id": "0x02cf1a68",
+  "name_record": "0x5703f30",
+  "constructors": [
+   "0x2f811fc",
+   "0x2ff4f48",
+   "0x300b7d0",
+   "0x301e9d0",
+   "0x3035a6c",
+   "0x3048eb4",
+   "0x305e85c",
+   "0x308a660",
+   "0x3098094"
+  ]
+ },
+ {
+  "name": "BKID_APP_IS_SWITCHING_SHUTTER_HALF_PRESS_AUTO2",
+  "internal_id": "0x1a69",
+  "property_id": "0x02cf1a69",
+  "name_record": "0x5703f40",
+  "constructors": [
+   "0x2f81254",
+   "0x30980b8"
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+binary: <A7S3_RESEARCH_ROOT>/firmware/fx3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked/lib/appFw.so
+product state: 0x47ce0a8   products: 9   getters: 47   registered: 11
+  PRODUCT_MODEL_LAX = 3 -> feature index 7
+  PRODUCT_MODEL_ALCIN_UUD = 4 -> feature index 6
+    0 camera_parameters                                LAX=1:TYPE_MENU_ITEM_LAX  ALCIN_UUD=2:TYPE_MENU_ITEM_ALCIN_UUD  *
+    3 animal_eye_af_phase_2_0                          LAX=0:TYPE_ANIMAL_EYE_AF_PHASE_2_0_SUPPORT  ALCIN_UUD=1:TYPE_ANIMAL_EYE_AF_PHASE_2_0_NOT_SUPPORT  *
+    4 animal_eye_af_in_movie                           LAX=0:TYPE_ANIMAL_EYE_AF_IN_MOVIE_SUPPORT  ALCIN_UUD=1:TYPE_ANIMAL_EYE_AF_IN_MOVIE_NOT_SUPPORT  *
+    6 af_tracking_continuity                           LAX=0:TYPE_AF_TRACKING_CONTINUITY_SUPPORT  ALCIN_UUD=1:TYPE_AF_TRACKING_CONTINUITY_NOT_SUPPORT  *
+   88 menu_item                                        LAX=1:TYPE_MENU_ITEM_LAX  ALCIN_UUD=2:TYPE_MENU_ITEM_ALCIN_UUD  *
