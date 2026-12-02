@@ -7,9 +7,10 @@ set -o pipefail
 BASE="$(cd "$(dirname "$0")/.." && pwd)"
 
 # 自动探测：优先找装了 libusb_package 的 python（pyusb 依赖）
-# 1) 常见路径（~/.workbuddy 等）2) 回退系统 python3
+# 1) 常见私有 python 安装目录 2) 回退系统 python3
 PY=""
-for _cand in "$HOME/.workbuddy/binaries/python/versions/"*/bin/python3 \
+for _cand in "$HOME"/.*/bin/python3 \
+             "$HOME"/.*/binaries/python/versions/*/bin/python3 \
              "$HOME"/.venv/bin/python3 "$HOME"/venv*/bin/python3; do
   [ -x "$_cand" ] && "$_cand" -c 'import libusb_package' 2>/dev/null && PY="$_cand" && break
 done
