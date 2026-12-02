@@ -2,9 +2,9 @@
 """QMP probe: read A7S3 kernel __fdt_pointer and the DTB it points at."""
 import socket, subprocess, time, json, os, sys, struct
 
-QEMU = '<A7S3_RESEARCH_ROOT>/qemu/build/qemu-system-aarch64'
-KERNEL = '<A7S3_RESEARCH_ROOT>/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked/vmlinux.bin'
-INITRD = '<A7S3_RESEARCH_ROOT>/qemu/minimal-initrd/initrd.cpio'
+QEMU = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'build', 'qemu-system-aarch64')
+KERNEL = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'firmware', 'a7s3', 'unpacked', 'firmware.tar_unpacked', '0700_part_image', 'dev', 'nflasha3_unpacked', 'vmlinux.bin')
+INITRD = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'minimal-initrd', 'initrd.cpio')
 SOCK = '/tmp/a7s3-qmp.sock'
 CMD = ("console=ttyAMA0 earlycon=pl011,0x09000000 rdinit=/init init=/init nokaslr "
        "ignore_loglevel loglevel=8 panic=-1 initcall_debug "

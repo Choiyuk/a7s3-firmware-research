@@ -3,7 +3,7 @@
 # Pulls the ORIGINAL BusyBox + glibc from the unpacked A7S3 initrd.img.
 set -euo pipefail
 
-ROOT="<A7S3_RESEARCH_ROOT>"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 SRC="$ROOT/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked/initrd.img_unpacked"
 OUT="$ROOT/qemu/minimal-initrd"
 STAGE="$(mktemp -d)"

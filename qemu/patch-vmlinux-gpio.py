@@ -28,8 +28,8 @@ entry 0 == 0x00000000ffff8000 (LE 00 80 ff ff 00 00 00 00).
 import struct
 import sys
 
-SRC = "<A7S3_RESEARCH_ROOT>/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked/vmlinux.bin"
-DST = "<A7S3_RESEARCH_ROOT>/qemu/vmlinux-gpio-patched.bin"
+SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'firmware', 'a7s3', 'unpacked', 'firmware.tar_unpacked', '0700_part_image', 'dev', 'nflasha3_unpacked', 'vmlinux.bin')
+DST = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'vmlinux-gpio-patched.bin')
 
 TABLE_FILE_OFF = 0x62b700   # link VA 0xffffff80086ab700 - 0xffffff8008080000
 SLOT_STRIDE = 96            # gpio*96 indexing seen in hw_gpio_set_mode_port

@@ -5,7 +5,7 @@
 # --profile app-loader milestone.
 set -euo pipefail
 
-ROOT="<A7S3_RESEARCH_ROOT>"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 QEMU="$ROOT/qemu/build/qemu-system-aarch64"
 # run-11 crash: INFRA2 -> libResourceBluetooth -> GPIO ioctl -> hw_gpio_set_mode_port
 # DABT because the SoC GPIO bank table (0xffffff80086ab700) holds real-chip

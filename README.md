@@ -23,6 +23,7 @@ a7s3-firmware-research/
 ├── notes/                    # 研究结论与笔记（从结论读起）
 │   ├── FINAL-CONCLUSION-2026-12-02.md   # 最终结论：6→24 补丁机制
 │   ├── README.md             # QEMU 仿真研究小结（run19–run25）
+│   ├── real-device-read-2026-12-03.md  # 真机只读实测记录（FW 4.0，服务模式读取）
 │   ├── battery-auth.md       # 电池认证链路逆向（独立文档）
 │   ├── findings-2026-12-02.md           # 当天详细发现（长文）
 │   └── SOURCES.md            # 上游项目与资料索引
@@ -96,10 +97,14 @@ RUN_ID=run24 SECONDS_LIMIT=150 ./run-apploader.sh
   注册失败（QEMU 无显示设备）→ abort，11 帧回溯已完整解码。
 - 结论：补丁机制成立；渲染验证被"无显示设备"挡住（环境限制，非补丁失败）。
 
-### 第 4 步：真机（只读，可选）
+### 第 4 步：真机（只读，已验证跑通）
 
 - 只做**只读观察**：确认类别 20 的 A7S3 上 Cine EI 菜单确实不出现（验证门控前提）。
-- 参考 `scripts/read_camera.command`（USB 服务模式只读备份，需 sudo，不写任何东西）。
+- `scripts/read_camera.command`（USB 服务模式只读备份，需 sudo，不写任何东西）
+  已在 **FW 4.0 真机 + macOS** 上实测跑通（`notes/real-device-read-2026-12-03.md`）。
+  关键：相机必须切 **MSC（海量存储）模式**，且 `pmca_patched.py` 的
+  `detach_kernel_driver(0)` 必须保留为真功能（root 下剥离 Apple 的
+  `IOUSBMassStorageInterfaceNub` 独占，PMCA 才能 claim 接口）。
 - **不刷真机**：改过的 appFw 过不了签名校验，刷入 = 变砖，无恢复手段。
 
 ---
@@ -114,7 +119,7 @@ RUN_ID=run24 SECONDS_LIMIT=150 ./run-apploader.sh
 | Cine EI 机制 | 在 A7S3 appFw 内部（共享代码，非 FX3 独有） |
 | QEMU 里程碑 | 补丁版 appFw dlopen 成功 + AppFw init 线程回溯（run23/24） |
 | 当前卡点 | QEMU 无显示设备对象 → libObj 显示 init abort（环境限制） |
-| 真机 | 只读观察可做；**刷入不可行**（签名校验，变砖风险） |
+| 真机 | 只读读取链路已在 FW 4.0 真机跑通（`notes/real-device-read-2026-12-03.md`）；**刷入不可行**（签名校验，变砖风险） |
 
 ---
 
@@ -128,6 +133,10 @@ RUN_ID=run24 SECONDS_LIMIT=150 ./run-apploader.sh
 4. **显示子系统是第二堵墙**：libObj 需要显示设备对象，QEMU 没有 → 需要像 FX3 参考
    （a7c2-qemu / menu-observe.c）那样做几十个服务桩才能渲染菜单。工程量大。
 5. **补丁偏移只对 5.01 复验过**：换固件版本必须重新定位，别照搬。
+6. **macOS 读真机的坑**：相机必须 **MSC 模式**（MTP 会被 `ptpcamerad` 独占）；
+   `detach_kernel_driver(0)` 必须保留为真功能并在 root 下执行，才能剥离 Apple 的
+   `IOUSBMassStorageInterfaceNub` 让 PMCA claim 接口（`pmca_patched.py` 曾把它
+   patch 成 no-op 导致一直 `Access denied`）。
 
 ---
 

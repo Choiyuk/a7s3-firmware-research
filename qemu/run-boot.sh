@@ -8,7 +8,7 @@
 # via the DTB /chosen node rather than -append.
 set -euo pipefail
 
-ROOT="<A7S3_RESEARCH_ROOT>"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 QEMU="$ROOT/qemu/build/qemu-system-aarch64"
 KERNEL="$ROOT/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked/vmlinux.bin"
 INITRD="$ROOT/qemu/minimal-initrd/initrd.cpio"

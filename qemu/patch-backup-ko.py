@@ -40,10 +40,10 @@
 # bootin.elf pid 133 before im.elf fork / dlopen(appFw.so)).
 #
 # Fail-closed: every patched instruction's original bytes are verified.
-import struct, sys
+import struct, sys, os
 
-SRC = "<A7S3_RESEARCH_ROOT>/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked/kmod/backup.ko"
-DST = "<A7S3_RESEARCH_ROOT>/qemu/backup-patched.ko"
+SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'firmware', 'a7s3', 'unpacked', 'firmware.tar_unpacked', '0700_part_image', 'dev', 'nflasha15_unpacked', 'kmod', 'backup.ko')
+DST = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'backup-patched.ko')
 
 d = bytearray(open(SRC, "rb").read())
 ORIG_LEN = len(d)

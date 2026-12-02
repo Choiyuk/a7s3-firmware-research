@@ -7,7 +7,7 @@
 # It only proves the original im.elf + appFw.so load their full dependency closure.
 set -euo pipefail
 
-ROOT="<A7S3_RESEARCH_ROOT>"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 USR="$ROOT/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked"
 INITRD_LIB="$ROOT/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked/initrd.img_unpacked/lib"
 OUT="$ROOT/qemu/apploader-initrd"
@@ -43,12 +43,13 @@ ln -sf libcrypt-2.25.so  "$STAGE/lib/libcrypt.so.1"
 ln -sf libanl-2.25.so    "$STAGE/lib/libanl.so.1"
 
 # ---- resolve and copy the /usr DT_NEEDED closure via python ----
-python3 - "$USR" "$STAGE/usr" <<'PY'
+python3 - "$USR" "$STAGE/usr" "$ROOT" <<'PY'
 import struct, sys, shutil, os
 from pathlib import Path
 USR = Path(sys.argv[1]); STAGE_USR = Path(sys.argv[2])
+ROOT = Path(sys.argv[3])
 LIBDIR = USR/'lib'; BINDIR = USR/'bin'
-INITRD_LIB = Path("<A7S3_RESEARCH_ROOT>/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked/initrd.img_unpacked/lib")
+INITRD_LIB = ROOT/'firmware'/'a7s3'/'unpacked'/'firmware.tar_unpacked'/'0700_part_image'/'dev'/'nflasha3_unpacked'/'initrd.img_unpacked'/'lib'
 
 def elf_needed(path):
     data = Path(path).read_bytes()
@@ -146,7 +147,7 @@ if _os.environ.get('INCLUDE_APPFW') == '1':
 
 # copy appFw.so PATCHED (6->24) only when included
 if 'appFw.so' in found:
-    patch_src = Path("<A7S3_RESEARCH_ROOT>/analysis/patched/appFw.so.patched-6to24")
+    patch_src = ROOT/'analysis'/'patched'/'appFw.so.patched-6to24'
     if patch_src.exists():
         shutil.copy(patch_src, STAGE_USR/'lib'/'appFw.so')
         print('appFw.so = PATCHED (mov w0,#0x14 -> #0x4 @ 0x2902f7c)')
@@ -184,7 +185,7 @@ print(f'copied {len(found)} /usr files (+ bootin.elf, +x applied to executables)
 # patch: run-12 proved a filled table entry is read by sysctl_init early boot ->
 # immediate panic; and over the LD_PRELOAD shim: no aarch64 ELF linker on this
 # host to rebuild a7s3-osal-trace.so.)
-pbt = Path("<A7S3_RESEARCH_ROOT>/qemu/libResourceBluetooth-patched.so")
+pbt = ROOT/'qemu'/'libResourceBluetooth-patched.so'
 dst_lib = STAGE_USR/'lib'/'libResourceBluetooth.so'
 if pbt.exists() and dst_lib.exists():
     shutil.copy(pbt, dst_lib)

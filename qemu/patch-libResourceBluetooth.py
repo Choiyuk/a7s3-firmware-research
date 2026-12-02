@@ -20,8 +20,8 @@ build-apploader-initrd.sh in place of the stock lib.
 
 import sys
 
-SRC = "<A7S3_RESEARCH_ROOT>/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha15_unpacked/lib/libResourceBluetooth.so"
-DST = "<A7S3_RESEARCH_ROOT>/qemu/libResourceBluetooth-patched.so"
+SRC = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'firmware', 'a7s3', 'unpacked', 'firmware.tar_unpacked', '0700_part_image', 'dev', 'nflasha15_unpacked', 'lib', 'libResourceBluetooth.so')
+DST = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'libResourceBluetooth-patched.so')
 OFF = 0x1450
 EXPECT = bytes([0x94, 0xfe, 0xff, 0x97])   # bl 0xea0 <ioctl@plt>
 REPL = bytes([0x00, 0x00, 0x80, 0x52])     # mov w0, #0

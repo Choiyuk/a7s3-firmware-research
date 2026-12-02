@@ -8,7 +8,8 @@ from pathlib import Path
 from hashlib import sha256
 import struct, json, sys
 
-IMAGE = Path('<A7S3_RESEARCH_ROOT>/firmware/a7s3/unpacked/firmware.tar_unpacked/0700_part_image/dev/nflasha3_unpacked/vmlinux.bin')
+ROOT = Path(__file__).resolve().parent.parent
+IMAGE = ROOT/'firmware'/'a7s3'/'unpacked'/'firmware.tar_unpacked'/'0700_part_image'/'dev'/'nflasha3_unpacked'/'vmlinux.bin'
 PIN = '112193304238aa01203dfe0529ebefbd3478070f9d34fd48be60ed61622dbbc5'
 LOOKUP_SIGNATURE = bytes.fromhex('82040058040400114340208b42486038')
 TOKEN_INDEX_SIGNATURE = bytes.fromhex('0000050009000c000f00150019001c00')
@@ -97,7 +98,7 @@ def main():
     out = recover()
     print(f"base=0x{out['base']:x} count={out['count']} lookup_start=0x{out['lookup_start']:x}")
     # dump full catalog to a file
-    catalog = Path('<A7S3_RESEARCH_ROOT>/analysis/a7s3-kallsyms.json')
+    catalog = ROOT/'analysis'/'a7s3-kallsyms.json'
     catalog.parent.mkdir(parents=True, exist_ok=True)
     catalog.write_text(json.dumps(out['rows'], separators=(',', ':')) + '\n')
     print('catalog written:', catalog)

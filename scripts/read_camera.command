@@ -4,8 +4,8 @@
 # 采用 ArcaneLantern kit 验证过的 macOS 方案：libusb-package + sudo。
 set -o pipefail
 
-BASE="<A7S3_RESEARCH_ROOT>"
-PY="<PYTHON3_WITH_CAPSTONE>"
+BASE="$(cd "$(dirname "$0")/.." && pwd)"
+PY="$(command -v python3 || echo python3)"
 PMCA="$BASE/tools/Sony-PMCA-RE"
 
 echo "=========================================="
