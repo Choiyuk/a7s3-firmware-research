@@ -14,9 +14,9 @@
 改 `4`=FX3）。A7S3 自己的 `appFw.so` 里就带着整套 Cine EI 相关机制（字符串、色彩
 矩阵、菜单 controller/presenter、preset-belt 视图），说明它像是索尼共享代码、由
 产品类别门控（**推断**，未在真机验证）。QEMU 全系统仿真把补丁版 `appFw.so` 真正
-`dlopen` 起来了，但 AppFw init 线程在 libObj 显示设备对象注册处失败并 abort——这是
-QEMU 环境缺显示设备所致。**能加载 ≠ 菜单能渲染**：菜单渲染未验证，需真机或完整
-显示服务桩。
+`dlopen` 起来了，但 AppFw init 线程 abort：**已观察到** abort 在 libObj 显示设备
+对象注册失败处；**推测**是 QEMU 环境缺显示设备所致（未证实）。**能加载 ≠ 菜单能
+渲染**：菜单渲染未验证，需真机或完整显示服务桩。
 
 ---
 
@@ -111,8 +111,8 @@ abort() ← libObj.so+0x15c154（widget 显示上下文 init）
   与 FX3 参考 `menu-observe.c` 里虚拟显示 `640×480` 一致。
 - abort 前置检查 `libObj+0x5c794`：内层初始化失败返回非零 → 走 abort；内层 `0x5c52c`
   走对象注册（`0xc9` = 对象/设备不存在，`0x77640`/`0x6ec38` 是对象注册表查询而非普通
-  malloc）——QEMU 里没有显示设备对象，故失败。**这是环境限制，不是补丁本身失败的
-  证据。**
+  malloc）。**已观察到**：失败发生在显示对象注册处；**推测**是 QEMU 里没有显示设备
+  对象所致，**未证实**。这是环境限制的推断，不是补丁本身失败的证据。
 
 ---
 
@@ -136,8 +136,8 @@ Sony loader 开机把 ~全部库 `RTLD_GLOBAL` 打进**一个全局符号池**�
 
 ## 5. 局限 / 未完成
 
-- 显示子系统在 QEMU 里无法初始化（无显示设备对象），挡住 appFw init 继续走，未能
-  观察到 Cine EI 菜单 controller/feature 门控的实际取值。
+- 显示子系统在 QEMU 里无法初始化（**推测**因无显示设备对象），挡住 appFw init
+  继续走，未能观察到 Cine EI 菜单 controller/feature 门控的实际取值。
 - 要走到「菜单渲染」需要 FX3 参考那套 opt-in 服务桩（`QEMU_DISPLAY_INFO_SERVICE`、
   `QEMU_DMM_SERVICE`、GPE 绘制 hook 等，几十个桩）——大工程，本次不继续。
 - 0x2902f7c 的**直接调用链已钉死**（`0x26c35d0 → 0x2902454 → 0x290245c: bl 0x2902f7c`，

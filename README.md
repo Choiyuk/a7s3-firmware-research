@@ -1,12 +1,13 @@
 # A7S3 Firmware Research
 
-对自有 Sony ILCE-7SM3（A7S3 III）固件的一次逆向工程研究记录：固件解包、产品类别
+对自有 Sony ILCE-7SM3（A7S III）固件的一次逆向工程研究记录：固件解包、产品类别
 对比、ARM64 反汇编、QEMU 全系统加载测试，以及 macOS 上通过 USB 服务模式对真机做
 只读读取。
 
-研究问题：A7S3 与 FX3 使用同一份 `appFw.so`，Cine EI / Cinema Line 的代码与 UI
-资源在 A7S3 二进制里都存在，但菜单不出现。怀疑原因是启动时产品类别（product
-class）常量把 feature index 指向了非 Cinema 目录。
+研究问题：本研究检查了 A7S3 的 `appFw.so`，发现其中包含 Cine EI 相关字符串、
+模型类、菜单资源和色彩矩阵符号。同时，静态分析发现产品类别（product class）枚举
+与多个 feature 门控表存在关联。目前正在研究这些门控是否与 A7S3 上 Cine EI 菜单
+不可见有关。
 
 > ⚠️ 合规边界（务必先读）
 > - 本仓库**不含任何固件字节**：没有 BODYDATA.DAT、没有解包出的 .so/.ko/vmlinux、没有 initrd 镜像。
@@ -56,12 +57,20 @@ a7s3-firmware-research/
 - **固件解包**：`fwtool.py`（a7iv 分支）能解 A7S3 5.01 与 FX3 7.02（同 CXD90057 平台）。
 - **门控常量定位**：`appFw.so + 0x2902f7c` = `mov w0,#0x14`（返回产品类枚举 20）；
   字节表 `0x371d060` 把枚举映射到 feature index（enum 20 → index 6，enum 4 → index 24）。
+- **调用链实证**：全文件 BL 位解码确认 `0x2902f7c` 被 `0x290245c` 直接调用（位于
+  函数 `0x2902454` 内），`0x2902454` 唯一调用者 `0x26c35d0`，其后紧跟
+  `bl 0x17f7ee4`（feature index 初始化）。`0x2902468` 把返回值写入 `0x7f64a60`，
+  与 `0x17f7ee4` 内经 `0x289deac` 读取的是同一地址——链路闭环，返回值确实进入
+  产品类缓存。**静态层面**已确认：改 `0x2902f7c` 返回值会沿这条链写到
+  `0x59a4f28`。**运行时**（QEMU 实测补丁后 `0x59a4f28=24`）尚未验证。
 - **门控表取值**（真实 `.rodata` 字节）：index 6 与 index 24 在
   `menu_item` / `product_concept` / `camera_parameters` 三张表里的值已读出。
 - **Cine EI 代码存在**：A7S3 的 `appFw.so` 内能找到 Cine EI 相关字符串、C++ RTTI
   类、本地化菜单资源、色彩矩阵符号（`AXIS_MULTI_MATRIX_CINE_EI_*`）。
 - **QEMU 加载**：原版内核在 QEMU 跑通 BusyBox；补丁版 `appFw.so` 成功 `dlopen`
-  （run23），随后 AppFw init 线程在 libObj 显示设备对象注册处 abort（run24/25）。
+  （run23），随后 AppFw init 线程 abort（run24/25）。**已观察到** abort 发生在
+  libObj 显示设备对象注册失败处；**推测原因**是 QEMU 没有相机原厂环境中的显示
+  设备对象；**尚未验证**补齐显示服务桩后 AppFw 能否继续跑到菜单渲染。
 - **macOS 真机只读**：USB 服务模式 `bk r` + 全备份区只读解析链路跑通（FW 4.0 机身）。
 
 ### 推测（基于静态分析，未在真机验证）
@@ -71,7 +80,11 @@ a7s3-firmware-research/
 
 ### 未完成 / 未验证
 
-- **Cine EI 菜单视觉渲染**：QEMU 卡在「无显示设备」；真机写入明确不做。
+- **运行时验证补丁效果**：静态链路已证明「改 `0x2902f7c` → 写缓存 `0x7f64a60` →
+  index 初始化」的代码路径，但补丁后 `0x59a4f28` 在运行时实际等于 24 尚未在
+  QEMU 中实测（需 QMP 内存检查，见 FINAL-CONCLUSION §八）。
+- **Cine EI 菜单视觉渲染**：QEMU 卡在显示设备对象注册失败（推测为无显示设备）；
+  真机写入明确不做。
 - **FW 4.0 固件静态分析**：4.00 固件已被 Sony 下架，无法离线分析；对 FW 4.0 机身
   只做了只读读取，未做固件字节级对照（`0x2902f7c` 的立即数在 4.0 上未重验）。
 - **真机菜单是否出现**：未验证，也不打算用写入方式验证。
@@ -137,9 +150,9 @@ RUN_ID=run24 SECONDS_LIMIT=150 ./run-apploader.sh
 - run23：补丁版 `appFw.so` 首次 dlopen 成功
   （`A7S3_DLOPEN pid=145 path=appFw.so result=0x7f70102930`），
   前提是复现索尼「全库 RTLD_GLOBAL 符号池」（244 库 3-pass 预加载，242 成功）。
-- run24：AppFw init 线程建 640×480 widget 窗口时 libObj 显示设备对象注册失败
-  （QEMU 无显示设备）→ abort，11 帧回溯已解码。
-- **局限**：能加载 ≠ 能渲染。渲染被「无显示设备」挡住，是环境限制。
+- run24：AppFw init 线程建 640×480 widget 窗口时，libObj 显示设备对象注册失败
+  （**推测**因 QEMU 无显示设备）→ abort，11 帧回溯已解码。
+- **局限**：能加载 ≠ 能渲染。渲染疑似被「无显示设备」挡住，属推测，未证实。
 
 ### 第 4 步：真机只读（可选，已跑通）
 
@@ -149,7 +162,8 @@ RUN_ID=run24 SECONDS_LIMIT=150 ./run-apploader.sh
 - 关键：相机必须切 **MSC（海量存储）模式**；`pmca_patched.py` 的
   `detach_kernel_driver(0)` 必须保留为真功能（root 下剥离 Apple 的
   `IOUSBMassStorageInterfaceNub` 独占，PMCA 才能 claim 接口）。
-- **不刷真机**：改过的 appFw 过不了签名校验，刷入 = 变砖，无恢复手段。
+- **不进行真机写入**：修改后的 `appFw.so` 未验证能否通过原厂签名与启动校验，
+  写入可能导致设备无法正常启动，故不尝试。
 
 ---
 
@@ -160,8 +174,8 @@ RUN_ID=run24 SECONDS_LIMIT=150 ./run-apploader.sh
 2. **符号归属要实证**：`_ZTIN2ux6wgtsys6WidgetE` 仅 libObj DEFINE、
    `_ZN4sidb*` 仅 libmpr DEFINE —— 别猜，用 `readelf`/重定位验证谁定义谁引用。
 3. **dlsym(RTLD_NEXT) 在 shim 里会撞 do_lookup_x（DABT）**，dlerror 用直接调用。
-4. **显示子系统**：libObj 需要显示设备对象，QEMU 没有 → 要渲染菜单需要像 FX3 参考
-   （a7c2-qemu / menu-observe.c）那样做几十个服务桩，工程量大。
+4. **显示子系统**：libObj 需要显示设备对象（QEMU 疑似没有，未证实）→ 要渲染菜单
+   需要像 FX3 参考（a7c2-qemu / menu-observe.c）那样做几十个服务桩，工程量大。
 5. **补丁偏移只对 5.01 复验过**：换固件版本必须重新定位，别照搬。
 6. **macOS 读真机**：相机必须 **MSC 模式**（MTP 会被 `ptpcamerad` 独占）；
    `detach_kernel_driver(0)` 必须保留为真功能并在 root 下执行，才能剥离 Apple 的
